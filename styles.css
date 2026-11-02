@@ -360,7 +360,7 @@ h1, h2, h3, h4 {
   display: flex;
   gap: 16px;
   width: max-content;
-  animation: scroll-logos 22s linear infinite;
+  animation: scroll-logos 33s linear infinite;
 }
 
 .brand-card {
@@ -380,6 +380,11 @@ h1, h2, h3, h4 {
   height: auto;
   object-fit: contain;
   border-radius: 6px;
+}
+
+/* Cult Beauty's stacked logo is much heavier than the wordmarks around it, so scale it down */
+.brand-card--small img {
+  max-height: 34px;
 }
 
 @keyframes scroll-logos {
@@ -1132,11 +1137,14 @@ h1, h2, h3, h4 {
   background: transparent;
 }
 
-/* Skits & Couples — fewer than four videos, so centre them instead of
+/* Skits, Couples, Lifestyle-Integrated, Direct Response & Yaps — fewer than four videos, so centre them instead of
    leaving them left-shifted in an otherwise-empty 4-column grid row.
    Card width matches the Fun Edits grid's column width exactly at every
    breakpoint (same calc as the base .tab-grid's repeat(4/2,1fr) + gap),
    so sizing is identical to the full-grid panels, just centered. */
+#product-ugc .tab-grid[data-panel="yaps"],
+#product-ugc .tab-grid[data-panel="lifestyle-integrated"],
+#product-ugc .tab-grid[data-panel="direct-response"],
 #product-ugc .tab-grid[data-panel="skits"],
 #product-ugc .tab-grid[data-panel="couples"] {
   display: flex;
@@ -1144,11 +1152,17 @@ h1, h2, h3, h4 {
   justify-content: center;
 }
 
+#product-ugc .tab-grid[data-panel="yaps"][hidden],
+#product-ugc .tab-grid[data-panel="lifestyle-integrated"][hidden],
+#product-ugc .tab-grid[data-panel="direct-response"][hidden],
 #product-ugc .tab-grid[data-panel="skits"][hidden],
 #product-ugc .tab-grid[data-panel="couples"][hidden] {
   display: none;
 }
 
+#product-ugc .tab-grid[data-panel="yaps"] .media-card,
+#product-ugc .tab-grid[data-panel="lifestyle-integrated"] .media-card,
+#product-ugc .tab-grid[data-panel="direct-response"] .media-card,
 #product-ugc .tab-grid[data-panel="skits"] .media-card,
 #product-ugc .tab-grid[data-panel="couples"] .media-card {
   flex: 0 1 calc(25% - 18px);
@@ -1430,6 +1444,9 @@ h1, h2, h3, h4 {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  #product-ugc .tab-grid[data-panel="yaps"] .media-card,
+  #product-ugc .tab-grid[data-panel="lifestyle-integrated"] .media-card,
+  #product-ugc .tab-grid[data-panel="direct-response"] .media-card,
   #product-ugc .tab-grid[data-panel="skits"] .media-card,
   #product-ugc .tab-grid[data-panel="couples"] .media-card {
     flex-basis: calc(50% - 12px);
@@ -1543,6 +1560,9 @@ h1, h2, h3, h4 {
     gap: 18px;
   }
 
+  #product-ugc .tab-grid[data-panel="yaps"] .media-card,
+  #product-ugc .tab-grid[data-panel="lifestyle-integrated"] .media-card,
+  #product-ugc .tab-grid[data-panel="direct-response"] .media-card,
   #product-ugc .tab-grid[data-panel="skits"] .media-card,
   #product-ugc .tab-grid[data-panel="couples"] .media-card {
     flex-basis: calc(50% - 9px);
