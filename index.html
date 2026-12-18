@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CG Showcase · Cerys · UGC &amp; Content Creator</title>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CG Showcase · Cerys · UGC &amp; Content Creator</title>
     <meta
       name="description"
       content="Cerys (CG Showcase) creates realistic, aspirational UGC and content for product brands, hotels, restaurants and experiences across TikTok, Instagram and paid social."
@@ -30,15 +29,8 @@
       content="Cerys (CG Showcase) creates realistic, aspirational UGC and content for product brands, hotels, restaurants and experiences across TikTok, Instagram and paid social."
     />
     <meta name="twitter:image" content="https://cgshowcase.co.uk/assets/images/hero.jpg" />
-
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
     <!-- Structured data for search engines and AI assistants -->
     <script type="application/ld+json">
       {
@@ -71,156 +63,104 @@
         }
       }
     </script>
-  </head>
-  <body>
-    <nav class="navigation" aria-label="Primary navigation">
-      <a href="#top" class="nav-logo">Cerys</a>
-      <div class="nav-links" id="navLinks">
-        <a href="#product-ugc" class="nav-link">Product + Services</a>
-        <a href="#hospitality" class="nav-link">Travel + Tourism</a>
-        <a href="#photography" class="nav-link">Photography</a>
-        <a href="#rates" class="nav-link">Rates</a>
-        <a href="#contact" class="nav-link">Work with me</a>
+<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=2">
+</head>
+<body>
+<header class="hero" id="top">
+<div class="topbar">
+  <a class="wordmark" href="#top">CG Showcase</a>
+  <nav class="menu" aria-label="Main"><a href="#about">About</a><a href="#brands">Brands</a><a href="#product-ugc">Videos</a><a href="#photography">Photography</a><a href="#rates">Rates</a><a href="#social">Social</a><a href="#contact">Contact</a></nav>
+</div>
+  <div class="stage">
+    <div class="hero-copy">
+      <h1><span class="script" data-enter="script">UGC by</span> <span class="name" data-enter="name">Cerys</span></h1>
+      <p class="role" data-enter="role">UGC creator &amp; strategist</p>
+    </div>
+    <div class="portrait-box"><img class="portrait" data-enter="portrait" src="images/cerys-arch.webp" alt="Cerys smiling in a lane hung with colourful lanterns" width="900" height="1050"></div>
+    <div class="hero-more" data-enter="more">
+      <div class="actions">
+        <a class="pill pill--wine pill--big" href="mailto:hello@cgshowcase.co.uk">Email me</a>
+        <span class="hello-note" aria-hidden="true"><svg viewBox="0 0 56 30"><path d="M53 5C38 2 20 7 6 20"/><path d="M6 10v11h12"/></svg>say hello!</span>
       </div>
-      <button class="mobile-menu-toggle" type="button" aria-label="Open menu" id="menuToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </nav>
+    </div>
+    <svg class="star star--a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><svg class="star star--b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><svg class="star star--c" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg>
+  </div>
+  <div class="reel">
+    <div class="band" id="band" data-enter="cards" role="img" aria-label="A moving film strip of Cerys's videos: products, hotels, dining and days out. Drag to spin it."></div>
+  </div>
+</header>
 
-    <section class="hero" id="top">
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-left">
-            <h1 class="hero-title">Hi, I'm Cerys!</h1>
-            <p class="hero-role">A full-time UGC Creator &amp; Strategist</p>
-            <p class="hero-subtitle">
-              With 10 years of marketing and e-commerce experience, I bring strategy and customer
-              psychology into every piece of work so it not only engages but converts.
-            </p>
-
-            <p class="hero-location">📍 North Wales / Manchester, UK</p>
-            <ul class="hero-facts">
-              <li>Can film at the beach or in the mountains (just can&rsquo;t promise the weather!)</li>
-              <li>Avid traveller + always happy to bring your product along</li>
-              <li>Dog mum to a Pomeranian</li>
-              <li>Couple/duo content available</li>
-            </ul>
-
-            <div class="hero-stats">
-              <div class="hero-stat">
-                <span class="hero-stat-value">6M+</span>
-                <span class="hero-stat-label">views generated in the past year across all platforms</span>
-              </div>
-              <div class="hero-stat">
-                <span class="hero-stat-value">1000+</span>
-                <span class="hero-stat-label">Products sold (on Amazon alone)</span>
-              </div>
-              <div class="hero-stat hero-stat-inline">
-                <span class="hero-stat-value">75%</span>
-                <span class="hero-stat-label">brand return rate</span>
-              </div>
-              <div class="hero-stat hero-stat-inline">
-                <span class="hero-stat-value">2-4x</span>
-                <span class="hero-stat-label">Avg. ROAS</span>
-              </div>
-              <div class="hero-stat hero-stat-inline">
-                <span class="hero-stat-value">Qualified</span>
-                <span class="hero-stat-label">Data Analyst</span>
-              </div>
-            </div>
-
-            <div class="contact-cta">
-              <a class="email-button" href="mailto:hello@cgshowcase.co.uk" aria-label="Email me">
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="email-icon">
-                  <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5Zm2.2.4V6l6.8 5.2L18.8 6v-.1ZM18.8 8.8l-6.1 4.6a1.2 1.2 0 0 1-1.4 0L5.2 8.8v9a.3.3 0 0 0 .3.3h13a.3.3 0 0 0 .3-.3Z" />
-                </svg>
-                <span>WORK WITH ME</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="hero-right">
-            <div class="hero-image-wrap">
-              <img
-                src="assets/images/hero.jpg"
-                alt="Cerys — CG Showcase"
-                class="hero-image"
-              />
-            </div>
-
-            <div class="brand-carousel" aria-label="Brands I have worked with">
-              <p class="carousel-label">Trusted by 50+ brands</p>
-              <div class="carousel-track-wrapper">
-                <div class="carousel-track">
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-1.png" alt="Client logo 1" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-7.png" alt="LOOKFANTASTIC logo" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-2.png" alt="Client logo 2" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-9.webp" alt="Wonderskin logo" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-4.png" alt="Client logo 4" /></figure>
-                  <figure class="brand-card brand-card--small"><img src="assets/images/placeholders/logos/logo-8.png" alt="Cult Beauty logo" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-3.jpeg" alt="Client logo 3" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-5.png" alt="Client logo placeholder 5" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-6.png" alt="Client logo 6" /></figure>
-                  <!-- duplicated for seamless scroll loop -->
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-1.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-7.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-2.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-9.webp" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-4.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card brand-card--small"><img src="assets/images/placeholders/logos/logo-8.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-3.jpeg" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-5.png" alt="" aria-hidden="true" /></figure>
-                  <figure class="brand-card"><img src="assets/images/placeholders/logos/logo-6.png" alt="" aria-hidden="true" /></figure>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+<main>
+<section id="about" class="sec sec--wine about on-wine">
+  <svg class="star star--d" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><svg class="star star--e" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg>
+  <div class="wrap collage">
+    <div class="about-intro">
+      <h2 class="title"><span class="script">hi :)</span> <span class="heavy">I&rsquo;m Cerys</span></h2>
+      <p class="about-words">I&rsquo;m a full-time UGC creator and strategist with a background in corporate e-commerce and data analytics. I bring strategy and customer psychology into every piece of work while making it look platform native, and I iterate based on what performs for your audience. Hired by some of the UK&rsquo;s top brands including Lookfantastic, Adobe, OpenTable &amp; Booking.com.</p>
+      <div class="pinned">
+        <ul class="facts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.800 7 12 7 12Z"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg><span>North Wales / Manchester, UK</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><span>Can film at the beach or in the mountains (just can&rsquo;t promise the weather!)</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><span>Dog mum to a Pomeranian</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1c1 7 4 10 11 11-7 1-10 4-11 11-1-7-4-10-11-11 7-1 10-4 11-11Z"/></svg><span>Couple/duo content available</span></li></ul>
       </div>
+    </div>
+    <div class="pile">
+      <div class="film-tall">
+        <span class="roller"></span>
+        <img src="assets/images/placeholders/photography/pulu-villas-12.jpg" alt="Sitting on the edge of an infinity pool" loading="lazy">
+        <img src="assets/images/placeholders/photography/bounce-18.jpg" alt="Holding up two shopping bags at a city market" loading="lazy">
+      </div>
+      <figure class="snap snap--a"><img src="assets/images/placeholders/photography/bounce-13.jpg" alt="Smiling while working on a laptop" loading="lazy"></figure>
+      <figure class="snap snap--b"><img src="assets/images/placeholders/photography/pulu-villas-19.jpg" alt="A floating breakfast tray on a pool" loading="lazy"></figure>
+    </div>
+    <ul class="stats"><li><strong>6M+</strong><span>views generated in the past year across all platforms</span></li><li><strong>1000+</strong><span>products sold (on Amazon alone)</span></li><li><strong>75%</strong><span>brand return rate</span></li><li><strong>2-4x</strong><span>avg. ROAS</span></li></ul>
+  </div>
+</section>
 
-      <a href="#product-ugc" class="section-arrow" aria-label="Scroll to portfolio"></a>
-    </section>
+<section id="brands" class="sec sec--blue">
+  <div class="rings" aria-hidden="true"><div><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div>
+  <div class="wrap brand-split">
+    <div>
+      <h2 class="title"><span class="script">brand</span> <span class="heavy">Feedback</span></h2>
+      <div class="feedback-notes">
+        <figure class="feedback-note">
+        <blockquote>“All videos look great and engaging! Thank you for all your work on this campaign.”</blockquote>
+        <figcaption>We Are Cohort</figcaption>
+      </figure>
+        <figure class="feedback-note">
+        <blockquote>“This is great! It’s been great working with you – we’ll definitely put you on our list for future campaigns.”</blockquote>
+        <figcaption>Travelzoo</figcaption>
+      </figure>
+        <figure class="feedback-note on-wine">
+        <blockquote>“Thank you so much, you’ve been incredibly quick and easy to work with throughout this process, I really appreciate it.”</blockquote>
+        <figcaption>Lookfantastic</figcaption>
+      </figure>
+      </div>
+    </div>
+    <aside class="clients">
+      <h2 class="title"><span class="script">past</span> <span class="heavy">Clients</span></h2>
+      <div class="logo-band">
+        <p class="trusted">Trusted by 50+ brands</p>
+        <ul class="logos"><li><img src="assets/images/placeholders/logos/logo-1.png" alt="Hily" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-7.png" alt="LOOKFANTASTIC logo" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-2.png" alt="ghd" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-9.webp" alt="Wonderskin logo" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-4.png" alt="Travelzoo" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-8.png" alt="Cult Beauty logo" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-3.jpeg" alt="Bounce" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-5.png" alt="Simple" loading="lazy"></li><li><img src="assets/images/placeholders/logos/logo-6.png" alt="Yaheetech" loading="lazy"></li><li><img class="logo--booking" src="assets/images/placeholders/logos/logo-10.svg" alt="Booking.com logo" loading="lazy"></li><li><img class="logo--adobe" src="assets/images/placeholders/logos/logo-11.png" alt="Adobe logo" loading="lazy"></li><li><img class="logo--opentable" src="assets/images/placeholders/logos/logo-12.png" alt="OpenTable logo" loading="lazy"></li></ul>
+      </div>
+    </aside>
+  </div>
+</section>
 
-    <section id="product-ugc" class="content-section alt">
-      <div class="container">
-        <div class="tab-picker">
-          <div class="tab-picker-top">
-            <p class="section-label tab-picker-title">Product + Service UGC</p>
-            <p class="tab-picker-label">
-              Choose a style
-              <svg class="tab-picker-arrow" viewBox="0 0 60 30" aria-hidden="true">
-                <path d="M2 4c14 2 34 6 44 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M36 15c4 1 8 3 10 6-3 1-7 1-11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </p>
-          </div>
-          <div class="tab-row" role="tablist" aria-label="Product UGC categories">
-          <button class="tab-btn is-active" type="button" data-tab="fun-edits">Fun Edits</button>
-          <button class="tab-btn" type="button" data-tab="direct-response">Direct Response</button>
-          <button class="tab-btn" type="button" data-tab="yaps">Yaps</button>
-          <button class="tab-btn" type="button" data-tab="lifestyle-integrated">Lifestyle-Integrated</button>
-          <button class="tab-btn" type="button" data-tab="couples">Couples</button>
-          <button class="tab-btn" type="button" data-tab="skits">Skits</button>
-          </div>
-        </div>
-
-        <div class="tab-panel-box">
-          <div class="tab-grid" data-panel="fun-edits">
-            <div class="media-card">
-              <p class="media-card-title">Viral Format &amp; Unexpected Product</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works why-it-works--intro" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-arrow" aria-hidden="true">&#8594;</span>
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Viral Format &amp; Unexpected Product</strong>The contrast creates curiosity and leaves your product lodged in the viewer&rsquo;s memory. Best for everyday products that need a fresh way into the feed.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/fun-edits-1.jpg" data-video>
-                  <source src="assets/videos/product-ugc/fun-edits-1.mp4" type="video/mp4" />
+<section id="product-ugc" class="sec sec--white">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title"><span class="script">product + service</span> <span class="heavy">UGC</span></h2>
+      <p class="taped note">All content uses psychology-backed scripts and realistic yet polished visuals that
+            feel real rather than staged.</p>
+    </div>
+    <div class="folder">
+      <div class="folder-tabs" role="tablist" aria-label="Product UGC by niche"><button class="tab-btn is-active" type="button" data-tab="apps">Apps &amp; tech</button><button class="tab-btn" type="button" data-tab="beauty">Beauty</button><button class="tab-btn" type="button" data-tab="food">Food &amp; drink</button><button class="tab-btn" type="button" data-tab="fashion">Fashion</button><button class="tab-btn" type="button" data-tab="home">Home</button><button class="tab-btn" type="button" data-tab="couples">Couples</button></div>
+      <div class="folder-body">
+<div class="tab-grid prints" data-panel="apps">
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/direct-response-1.jpg" data-video>
+                  <source src="media/videos/direct-response-1.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -228,21 +168,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Viral Format &amp; Education</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Viral Format &amp; Education</strong>This format turns education into entertainment and builds brand awareness at the same time.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/fun-edits-2.jpg" data-video>
-                  <source src="assets/videos/product-ugc/fun-edits-2.mp4" type="video/mp4" />
+              </div><span class="views-shot"><img src="images/views-opentable.jpg" alt="Screenshot: 1.8m views" width="219" height="80" loading="lazy"></span><p class="media-card-title">OpenTable</p><p class="media-card-format">Problem to Solution + Demo</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/adobe-firefly.jpg" data-video>
+                  <source src="media/videos/adobe-firefly.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -250,21 +179,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Your Product as a Character</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Your Product as a Character</strong>Personifying your product guides the viewer through a demo, making complex or multi-USP products feel effortless to understand.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/fun-edits-3.jpg" data-video>
-                  <source src="assets/videos/product-ugc/fun-edits-3.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Adobe Firefly</p><p class="media-card-format">Tutorial</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/booking-com.jpg" data-video>
+                  <source src="media/videos/booking-com.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -272,21 +190,12 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Stop Motion</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Stop Motion</strong>The satisfaction of stop-motions causes pattern interrupt in the feed and is satisfying to watch, leading to high message retention rates and engaging viewers through to the call to action.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/fun-edits-4.jpg" data-video>
-                  <source src="assets/videos/product-ugc/fun-edits-4.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Booking.com</p><p class="media-card-format">Storyline + Demo</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/direct-response-4.jpg" data-video>
+                  <source src="media/videos/direct-response-4.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -294,110 +203,11 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="tab-grid" data-panel="lifestyle-integrated" hidden>
-            <div class="media-card">
-              <p class="media-card-title">Day in the Life</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Day in the Life</strong>Follows the product from doorstep delivery through to the bedtime routine, weaving it naturally into breakfast, cooking and winding down so it feels like a genuine daily habit rather than a one-off mention. Builds familiarity and trust through repetition across several real moments in the day.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-4.jpg" data-video>
-                  <source src="assets/videos/product-ugc/lifestyle-integrated-4.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">In-Store Vlog</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>In-Store Vlog</strong>Filmed in a real retail environment, this format shows your product being picked straight off the shelf, helping viewers picture themselves doing the same. Best for brands looking to highlight their in-store presence, or spotlighting a new launch.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-2.jpg" data-video>
-                  <source src="assets/videos/product-ugc/lifestyle-integrated-2.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Product Review</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Product Review</strong>The trusted-friend format. Introduce the product, cover what makes it worth buying, and close with a clear verdict. Ideal when there&rsquo;s no single dramatic problem to solve; you just have a great product and want people to know about it.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-1.jpg" data-video>
-                  <source src="assets/videos/product-ugc/lifestyle-integrated-1.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tab-grid" data-panel="direct-response" hidden>
-            <div class="media-card">
-              <p class="media-card-title">Problem to Solution + Demo</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Problem to Solution + Demo</strong>Leading with a very specific pain point making viewers recognise themselves, then positions your product as the fix, walking through your product step by step in a way that feels genuinely useful, not scripted. Powerful for showing how easy your product is to use.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/direct-response-1.jpg" data-video>
-                  <source src="assets/videos/product-ugc/direct-response-1.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Problem to Solution</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Problem to Solution</strong>The Problem Solution leads with a very specific pain point making viewers recognise themselves, then positions your product as the fix. Powerful for driving conversions because it shows all your product&rsquo;s features in one digestible video.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/direct-response-2.jpg" data-video>
+              </div><p class="media-card-title">Gemini</p><p class="media-card-format">Limited Time Promotion</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/direct-response-2.jpg" data-video>
                   <source src="assets/videos/product-ugc/direct-response-2.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -406,21 +216,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Testimonial</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Testimonial</strong>A raw, &ldquo;FaceTime&rdquo; style testimonial built around genuine, high-trust social proof. This format leans heavily into an authentic, face-to-camera conversation with minimal B-roll, making the viewer feel like they are getting an honest recommendation from a trusted friend. It is highly effective for breaking through consumer skepticism, overcoming product objections, and driving conversions through pure peer-to-peer trust.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/direct-response-6.jpg" data-video>
-                  <source src="assets/videos/product-ugc/direct-response-6.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Splitwise</p><p class="media-card-format">Problem to Solution</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/roamless-skit.jpg" data-video>
+                  <source src="media/videos/roamless-skit.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -428,22 +227,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="tab-grid" data-panel="couples" hidden>
-            <div class="media-card">
-              <p class="media-card-title">Value Prop Focus</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Value Prop Focus</strong>A product integrated smoothly into a couple&rsquo;s everyday routine removes the feeling of a cold, scripted advertisement and dual perspectives build trust.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/couples-2.jpg" data-video>
-                  <source src="assets/videos/product-ugc/couples-2.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Roamless</p><p class="media-card-format">Two Person Comedy Skit</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/tagada-pay.jpg" data-video>
+                  <source src="media/videos/tagada-pay.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -451,103 +238,11 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Montage</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Montage</strong>Fast-cut visuals synced to trending audio that make your product feel like a natural part of someone&rsquo;s world. Reach new audiences in a way that feels organic rather than advertised to.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/couples-3.jpg" data-video>
-                  <source src="assets/videos/product-ugc/couples-3.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">B-Roll</p>
-              <div class="video-card" data-video-card>
-                <span class="corner-banner">B-Roll</span>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/couples-4.jpg" data-video>
-                  <source src="assets/videos/product-ugc/couples-4.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tab-grid" data-panel="skits" hidden>
-            <div class="media-card">
-              <p class="media-card-title">One Person, Multiple Personas</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>One Person, Multiple Personas</strong>By switching appearance, one person plays two parts. It&rsquo;s a scroll-stopper because viewers are drawn into the conversation, and it lets us voice a different buyer&rsquo;s doubts, wants and reactions with each &ldquo;person,&rdquo; then win them all over by the end. Best for products where you want to go into detail on the USPs.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-3.jpg" data-video>
-                  <source src="assets/videos/product-ugc/lifestyle-integrated-3.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Two Person Comedy Skit</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Two Person Comedy Skit</strong>Your product is the punchline of a relatable back-and-forth. The one who&rsquo;s converted versus the one who still needs convincing. Viewers stay for the joke and absorb the product without feeling sold to. Best for brands with a product that needs a bit more explaining or demonstration.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/couples-1.jpg" data-video>
-                  <source src="assets/videos/product-ugc/couples-1.mp4" type="video/mp4" />
-                </video>
-                <button class="video-play-button" type="button" aria-label="Play video" data-play>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
-                </button>
-                <div class="video-controls">
-                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
-                </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Greenscreen</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Greenscreen</strong>Playing an exaggerated, frustrated version of the everyday consumer makes the creator instantly relatable and worth watching. It&rsquo;s a scroll-stopper because that emotional pull drives stronger organic engagement and shares, while lowering viewers&rsquo; natural skepticism toward branded content. Best for products that solve a frustration people will instantly recognise in themselves.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/skits-3.jpg" data-video>
+              </div><p class="media-card-title">Tagada Pay</p><p class="media-card-format">Greenscreen</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/skits-3.jpg" data-video>
                   <source src="assets/videos/product-ugc/skits-3.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -556,22 +251,14 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="tab-grid" data-panel="yaps" hidden>
-            <div class="media-card">
-              <p class="media-card-title">Experience Narrative</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Experience Narrative</strong>Centered entirely on an authentic customer story with extremely soft branding, this format lowers the viewer's defenses, eliminates sales skepticism, and builds deep, peer-verified trust. Great for community-driven campaigns, top-of-funnel brand awareness, and high-consideration purchases.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-5.jpg" data-video>
-                  <source src="assets/videos/product-ugc/lifestyle-integrated-5.mp4" type="video/mp4" />
+              </div><p class="media-card-title">CutUGC</p><p class="media-card-format">Greenscreen</p></div>
+</div>
+<div class="tab-grid prints" data-panel="beauty" hidden>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/fun-edits-3.jpg" data-video>
+                  <source src="assets/videos/product-ugc/fun-edits-3.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -579,21 +266,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Limited Time Promotion</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Limited Time Promotion</strong>Builds on the classic Problem to Solution format by weaving in a live discount code or promotion, giving viewers the extra nudge to act in the moment instead of scrolling on. Especially effective around sales periods, launches and limited-time offers.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/direct-response-4.jpg" data-video>
-                  <source src="assets/videos/product-ugc/direct-response-4.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Glow Hub</p><p class="media-card-format">Your Product as a Character</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/byoma.jpg" data-video>
+                  <source src="media/videos/byoma.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -601,21 +277,10 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-
-            <div class="media-card">
-              <p class="media-card-title">Persona-Targeted Listicle</p>
-              <div class="video-card" data-video-card>
-                <button class="why-it-works" type="button" data-why-toggle aria-label="Why this works">
-                  <span class="why-it-works-emoji" aria-hidden="true">💡</span>
-                  Why it works
-                </button>
-                <div class="why-it-works-panel">
-                  <p><strong>Persona-Targeted Listicle</strong>A curated list format built around one specific persona or occasion, such as gifting or a particular skin concern, so every viewer who fits the brief feels like it was made just for them. Strong for driving click-through on multi-product ranges and gift sets.</p>
-                </div>
-                <video class="ugc-video-flat" playsinline preload="metadata" poster="assets/images/placeholders/product-ugc/direct-response-5.jpg" data-video>
-                  <source src="assets/videos/product-ugc/direct-response-5.mp4" type="video/mp4" />
+              </div><p class="media-card-title">Byoma</p><p class="media-card-format">Problem to Solution</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/rollr.jpg" data-video>
+                  <source src="media/videos/rollr.mp4" type="video/mp4" />
                 </video>
                 <button class="video-play-button" type="button" aria-label="Play video" data-play>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
@@ -623,52 +288,379 @@
                 <div class="video-controls">
                   <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="note-box">
-          <p>All content uses psychology-backed scripts and realistic yet polished visuals that
-            feel real rather than staged.</p>
-        </div>
+              </div><p class="media-card-title">Rollr</p><p class="media-card-format">Upgrade</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/lookfantastic.jpg" data-video>
+                  <source src="media/videos/lookfantastic.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Lookfantastic</p><p class="media-card-format">Wishlist</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/wonderskin.jpg" data-video>
+                  <source src="assets/videos/product-ugc/direct-response-3.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Wonderskin</p><p class="media-card-format">Demo</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/direct-response-5.jpg" data-video>
+                  <source src="media/videos/direct-response-5.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><span class="views-shot"><img src="images/views-cultbeauty.jpg" alt="Screenshot: 153k views" width="241" height="112" loading="lazy"></span><p class="media-card-title">Cult Beauty</p><p class="media-card-format">Persona-Targeted Listicle</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/sassy-saints.jpg" data-video>
+                  <source src="media/videos/sassy-saints.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Sassy Saints</p><p class="media-card-format">Demo + How To</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-2.jpg" data-video>
+                  <source src="media/videos/couples-2.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Skin techniques</p><p class="media-card-format">Value Prop Focus</p></div>
+</div>
+<div class="tab-grid prints" data-panel="food" hidden>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/surreal.jpg" data-video>
+                  <source src="media/videos/surreal.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Surreal</p><p class="media-card-format">Interactive Viral Format</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/surreal-clone.jpg" data-video>
+                  <source src="media/videos/surreal-clone.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Surreal</p><p class="media-card-format">Clone Comparison</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/giants.jpg" data-video>
+                  <source src="media/videos/giants.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Giants</p><p class="media-card-format">Comparison</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-2.jpg" data-video>
+                  <source src="assets/videos/product-ugc/lifestyle-integrated-2.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Love Corn</p><p class="media-card-format">In-Store Vlog</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/fun-edits-2.jpg" data-video>
+                  <source src="assets/videos/product-ugc/fun-edits-2.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Free Soul</p><p class="media-card-format">Viral Format &amp; Education</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/quaker.jpg" data-video>
+                  <source src="media/videos/quaker.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Quaker</p><p class="media-card-format">Lifestyle</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-4.jpg" data-video>
+                  <source src="assets/videos/product-ugc/lifestyle-integrated-4.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Nutrition Geeks</p><p class="media-card-format">Day in the Life</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/ankhway.jpg" data-video>
+                  <source src="media/videos/ankhway.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Ankhway</p><p class="media-card-format">Customer Reviews</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/tesco.jpg" data-video>
+                  <source src="media/videos/tesco.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Tesco</p><p class="media-card-format">In-Store Vlog</p></div>
+</div>
+<div class="tab-grid prints" data-panel="fashion" hidden>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-1.jpg" data-video>
+                  <source src="assets/videos/product-ugc/lifestyle-integrated-1.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">MyProtein</p><p class="media-card-format">Product Review</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/direct-response-6.jpg" data-video>
+                  <source src="assets/videos/product-ugc/direct-response-6.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Solace</p><p class="media-card-format">Testimonial</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/myprotein-styling.jpg" data-video>
+                  <source src="media/videos/myprotein-styling.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">MyProtein</p><p class="media-card-format">Styling</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/magnetic-bracelet.jpg" data-video>
+                  <source src="media/videos/magnetic-bracelet.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Gauss Therapy</p><p class="media-card-format">Upgrade</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/fun-edits-4.jpg" data-video>
+                  <source src="assets/videos/product-ugc/fun-edits-4.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Jewellery Box</p><p class="media-card-format">Stop Motion</p></div>
+</div>
+<div class="tab-grid prints" data-panel="home" hidden>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/fun-edits-1.jpg" data-video>
+                  <source src="assets/videos/product-ugc/fun-edits-1.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Flash</p><p class="media-card-format">Viral Format &amp; Unexpected Product</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/ninja-crispi.jpg" data-video>
+                  <source src="media/videos/ninja-crispi.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Ninja Crispi</p><p class="media-card-format">Demo</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-1.jpg" data-video>
+                  <source src="assets/videos/product-ugc/couples-1.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Vanish</p><p class="media-card-format">Two Person Comedy Skit</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-3.jpg" data-video>
+                  <source src="assets/videos/product-ugc/lifestyle-integrated-3.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Cath Kidston</p><p class="media-card-format">One Person, Multiple Personas</p></div>
+</div>
+<div class="tab-grid prints" data-panel="couples" hidden>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-2.jpg" data-video>
+                  <source src="media/videos/couples-2.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Skin techniques</p><p class="media-card-format">Value Prop Focus</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-1.jpg" data-video>
+                  <source src="assets/videos/product-ugc/couples-1.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Vanish</p><p class="media-card-format">Two Person Comedy Skit</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/roamless-skit.jpg" data-video>
+                  <source src="media/videos/roamless-skit.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Roamless</p><p class="media-card-format">Two Person Comedy Skit</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-3.jpg" data-video>
+                  <source src="media/videos/couples-3.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Tala</p><p class="media-card-format">Montage</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <span class="corner-banner">B-Roll</span>
+                <video class="ugc-video-flat" playsinline preload="none" poster="assets/images/placeholders/product-ugc/couples-4.jpg" data-video>
+                  <source src="assets/videos/product-ugc/couples-4.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Montage</p><p class="media-card-format">B-Roll</p></div>
+<div class="media-card"><div class="video-card" data-video-card>
+                <video class="ugc-video-flat" playsinline preload="none" poster="media/posters/kiiwii.jpg" data-video>
+                  <source src="media/videos/kiiwii.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><p class="media-card-title">Kiiwii</p><p class="media-card-format">Tier List</p></div>
+</div>
       </div>
+    </div>
+  </div>
+</section>
 
-      <a href="#hospitality" class="section-arrow" aria-label="Scroll to hospitality portfolio"></a>
-    </section>
-
-    <section id="hospitality" class="content-section">
-      <div class="container">
-        <div class="tab-picker">
-          <div class="tab-picker-top">
-            <p class="section-label tab-picker-title">Travel and Tourism UGC</p>
-            <p class="tab-picker-label">
-              Choose a category
-              <svg class="tab-picker-arrow" viewBox="0 0 60 30" aria-hidden="true">
-                <path d="M2 4c14 2 34 6 44 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M36 15c4 1 8 3 10 6-3 1-7 1-11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </p>
-          </div>
-          <div class="tab-row" role="tablist" aria-label="Hospitality categories">
-          <button class="tab-btn is-active" type="button" data-tab="dining-activities">Dining &amp; Activities</button>
-          <button class="tab-btn" type="button" data-tab="hotels">Hotels</button>
-          </div>
-        </div>
-
-        <div class="tab-panel-box">
-          <h3 class="tab-panel-title" data-panel-title>Dining &amp; Activities</h3>
-
-        <div class="tab-grid" data-panel="dining-activities">
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--narration" type="button" data-why-toggle aria-label="Video note">Narration</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Narration</strong>Use voice-over videos with scripted dialogue to walk viewers naturally through a specific location, service, or menu.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/activities-2.jpg" data-video>
+<section id="hospitality" class="sec sec--blue">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title"><span class="script">travel + tourism</span> <span class="heavy">UGC</span></h2>
+      <div class="tab-wrap"><button class="tab-hint" type="button" tabindex="-1" aria-hidden="true" onclick="this.nextElementSibling.querySelector('[data-tab=hotels]').click()">click for hotels<svg viewBox="0 0 36 40"><path d="M3 9c16-4 27 6 23 25"/><path d="M19 28l7 7 5-9"/></svg></button><div class="label-tabs" role="tablist" aria-label="Travel categories"><button class="tab-btn pill is-active" type="button" data-tab="dining-activities">Dining &amp; Activities</button><button class="tab-btn pill" type="button" data-tab="hotels">Hotels</button></div></div>
+    </div>
+  </div>
+<div class="tab-grid film-row on-wine" data-panel="dining-activities">
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/activities-2.jpg" data-video>
                     <source src="assets/videos/hospitality/activities-2.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -677,21 +669,33 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
+                </div><h3 class="example-title">Portmeirion (2M views)</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                <video class="ugc-video" playsinline preload="none" poster="media/posters/hot-springs.jpg" data-video>
+                  <source src="media/videos/hot-springs.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                 </div>
-              </div>
-            </div>
-            <h4 class="example-title">Portmeirion (2M views)</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--model" type="button" data-why-toggle aria-label="Video note">Model Montage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Model Montage</strong>Lifestyle clips with real people to add a relatable, human touch to your brand experience.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/dining-2.jpg" data-video>
+              </div><h3 class="example-title">Hot Springs, Australia</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                
+                
+                <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/product-ugc/lifestyle-integrated-5.jpg" data-video>
+                  <source src="assets/videos/product-ugc/lifestyle-integrated-5.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play-button" type="button" aria-label="Play video" data-play>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5-10-6.5Z"></path></svg>
+                </button>
+                <div class="video-controls">
+                  <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
+                </div>
+              </div><h3 class="example-title">Travelzoo</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/dining-2.jpg" data-video>
                     <source src="assets/videos/hospitality/dining-2.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -700,21 +704,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">The Pasta Factory</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--faceless" type="button" data-why-toggle aria-label="Video note">Faceless Montage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Faceless Montage</strong>Aesthetic, cinematic edits that highlight products or locations without showing faces, ideal for moody or abstract storytelling.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/dining-3.jpg" data-video>
+                </div><h3 class="example-title">The Pasta Factory</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/dining-3.jpg" data-video>
                     <source src="assets/videos/hospitality/dining-3.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -723,21 +715,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Lords of The Manor</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--narration" type="button" data-why-toggle aria-label="Video note">Narration</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Narration</strong>Use voice-over videos with scripted dialogue to walk viewers naturally through a specific location, service, or menu.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/activities-1.jpg" data-video>
+                </div><h3 class="example-title">Lords of The Manor</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/activities-1.jpg" data-video>
                     <source src="assets/videos/hospitality/activities-1.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -746,21 +726,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Van Gogh Art &amp; Light Exhibition</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--demo" type="button" data-why-toggle aria-label="Video note">Demo Montage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Demo Montage</strong>Grab attention at the top of the funnel with a fast-paced product or service demonstration paired with upbeat music to maximize retention.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/activities-3.jpg" data-video>
+                </div><h3 class="example-title">Van Gogh Art &amp; Light Exhibition</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/activities-3.jpg" data-video>
                     <source src="assets/videos/hospitality/activities-3.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -769,21 +737,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Rollney</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--narration" type="button" data-why-toggle aria-label="Video note">Narration</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Narration</strong>Use voice-over videos with scripted dialogue to walk viewers naturally through a specific location, service, or menu.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/dining-1.jpg" data-video>
+                </div><h3 class="example-title">Rollney</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/dining-1.jpg" data-video>
                     <source src="assets/videos/hospitality/dining-1.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -792,21 +748,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Merlin's Restaurant</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--narration" type="button" data-why-toggle aria-label="Video note">Narration</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Narration</strong>Use voice-over videos with scripted dialogue to walk viewers naturally through a specific location, service, or menu.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/activities-4.jpg" data-video>
+                </div><h3 class="example-title">Merlin's Restaurant</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/activities-4.jpg" data-video>
                     <source src="assets/videos/hospitality/activities-4.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -815,23 +759,11 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Nuanu</h4>
-          </article>
-        </div>
-
-        <div class="tab-grid" data-panel="hotels" hidden>
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--ab" type="button" data-why-toggle aria-label="Video note">A/B tested</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>A/B Test Variant</strong>Compare multiple versions of a single video by trying different lengths or text hooks to see what drives the highest engagement and conversions.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-1.jpg" data-video>
+                </div><h3 class="example-title">Nuanu</h3></article>
+</div>
+<div class="tab-grid film-row on-wine" data-panel="hotels" hidden>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-1.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-1.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -840,21 +772,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">AirBnB, England</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--raw" type="button" data-why-toggle aria-label="Video note">Raw Footage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Raw Footage</strong>Receive unedited, original video files to repurpose into endless variations for versatile storytelling (available as an add-on).</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-2.jpg" data-video>
+                </div><h3 class="example-title">AirBnB, England</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-2.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-2.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -863,21 +783,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Aira, Bangkok</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--faceless" type="button" data-why-toggle aria-label="Video note">Faceless Montage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Faceless Montage</strong>Aesthetic, cinematic edits that highlight products or locations without showing faces, ideal for moody or abstract storytelling.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-3.jpg" data-video>
+                </div><h3 class="example-title">Aira, Bangkok</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-3.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-3.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -886,21 +794,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Airbnb, Glasgow</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--narration" type="button" data-why-toggle aria-label="Video note">Narration</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Narration</strong>Use voice-over videos with scripted dialogue to walk viewers naturally through a specific location, service, or menu.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-4.jpg" data-video>
+                </div><h3 class="example-title">Airbnb, Glasgow</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-4.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-4.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -909,21 +805,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Bounce, Melbourne</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--raw" type="button" data-why-toggle aria-label="Video note">Raw Footage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Raw Footage</strong>Receive unedited, original video files to repurpose into endless variations for versatile storytelling (available as an add-on).</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-5.jpg" data-video>
+                </div><h3 class="example-title">Bounce, Melbourne</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-5.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-5.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -932,21 +816,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Okada</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--ab" type="button" data-why-toggle aria-label="Video note">A/B tested</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>A/B Test Variant</strong>Compare multiple versions of a single video by trying different lengths or text hooks to see what drives the highest engagement and conversions.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-6.jpg" data-video>
+                </div><h3 class="example-title">Okada</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-6.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-6.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -955,21 +827,9 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Radison, London</h4>
-          </article>
-
-          <article class="example-item">
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="video-card" data-video-card>
-                  <button class="video-tag video-tag--model" type="button" data-why-toggle aria-label="Video note">Model Montage</button>
-                  <div class="why-it-works-panel">
-                    <p><strong>Model Montage</strong>Lifestyle clips with real people to add a relatable, human touch to your brand experience.</p>
-                  </div>
-                  <video class="ugc-video" playsinline preload="metadata" poster="assets/images/placeholders/hospitality/hotels-7.jpg" data-video>
+                </div><h3 class="example-title">Radison, London</h3></article>
+<article class="example-item"><div class="video-card" data-video-card>
+                  <video class="ugc-video" playsinline preload="none" poster="assets/images/placeholders/hospitality/hotels-7.jpg" data-video>
                     <source src="assets/videos/hospitality/hotels-7.mp4" type="video/mp4" />
                   </video>
                   <button class="video-play-button" type="button" aria-label="Play video" data-play>
@@ -978,404 +838,196 @@
                   <div class="video-controls">
                     <input class="video-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Video progress" data-progress />
                   </div>
-                </div>
-              </div>
-            </div>
-            <h4 class="example-title">Okada, Manila</h4>
-          </article>
-        </div>
-        </div>
-      </div>
+                </div><h3 class="example-title">Okada, Manila</h3></article>
+</div>
+  <div class="wrap"><p class="hint">scroll along <svg viewBox="0 0 58 26" aria-hidden="true"><path d="M2 6c16 12 34 14 52 6M44 7l11 4-7 10"/></svg></p></div>
+</section>
 
-      <a href="#photography" class="section-arrow" aria-label="Scroll to photography portfolio"></a>
-    </section>
-
-    <section id="photography" class="content-section alt">
-      <div class="container">
-        <div class="section-header">
-          <h2>Photography</h2>
-        </div>
-        <p class="category-intro category-intro--wide">
-          Social-first lifestyle photography designed to feel authentic, engaging, and platform-ready.
-        </p>
-
-        <div class="logo-filter-row" role="tablist" aria-label="Filter the gallery by client">
-          <button class="logo-filter-btn is-active" type="button" data-tab="aira" aria-label="Show photos for Aira">
+<section id="photography" class="sec sec--wine on-wine">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title"><span class="script">social-first</span> <span class="heavy">Photography</span></h2>
+      <p class="intro">Social-first lifestyle photography designed to feel authentic, engaging, and platform-ready.</p>
+    </div>
+    <div class="client-row" role="tablist" aria-label="Filter the gallery by client"><button class="logo-filter-btn is-active" type="button" data-tab="aira" aria-label="Show photos for Aira">
             <img src="assets/images/placeholders/photography/logo-aira.png" alt="Aira logo" />
-          </button>
-          <button class="logo-filter-btn" type="button" data-tab="bounce" aria-label="Show photos for Bounce">
+          </button><button class="logo-filter-btn" type="button" data-tab="bounce" aria-label="Show photos for Bounce">
             <img src="assets/images/placeholders/photography/logo-bounce.png" alt="Bounce logo" />
-          </button>
-          <button class="logo-filter-btn" type="button" data-tab="lords-of-the-manor" aria-label="Show photos for Lords of the Manor">
+          </button><button class="logo-filter-btn" type="button" data-tab="lords-of-the-manor" aria-label="Show photos for Lords of the Manor">
             <img src="assets/images/placeholders/photography/logo-lords-of-the-manor.png" alt="Lords of the Manor logo" />
-          </button>
-          <button class="logo-filter-btn" type="button" data-tab="pulu-villas" aria-label="Show photos for Pulu Villas">
+          </button><button class="logo-filter-btn" type="button" data-tab="pulu-villas" aria-label="Show photos for Pulu Villas">
             <img src="assets/images/placeholders/photography/logo-pulu-villas.png" alt="Pulu Villas logo" />
-          </button>
-        </div>
-
-        <div class="tab-grid photo-grid" data-panel="aira">
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-1.jpg" alt="Aira photography 1" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-2.jpg" alt="Aira photography 2" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-3.jpg" alt="Aira photography 3" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-4.jpg" alt="Aira photography 4" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-5.jpg" alt="Aira photography 5" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-6.jpg" alt="Aira photography 6" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-7.jpg" alt="Aira photography 7" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-8.JPG" alt="Aira photography 8" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-9.jpg" alt="Aira photography 9" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-10.JPG" alt="Aira photography 10" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-11.jpg" alt="Aira photography 11" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-12.jpg" alt="Aira photography 12" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-13.jpg" alt="Aira photography 13" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-14.jpg" alt="Aira photography 14" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-15.jpg" alt="Aira photography 15" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-16.jpg" alt="Aira photography 16" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-17.JPG" alt="Aira photography 17" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/aria-18.jpg" alt="Aira photography 18" loading="lazy" />
-          </div>
-
+          </button></div>
+<div class="tab-grid photo-grid" data-panel="aira">
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-1.jpg" alt="Aira photography 1" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-2.jpg" alt="Aira photography 2" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-3.jpg" alt="Aira photography 3" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-4.jpg" alt="Aira photography 4" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-5.jpg" alt="Aira photography 5" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-6.jpg" alt="Aira photography 6" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-7.jpg" alt="Aira photography 7" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-8.JPG" alt="Aira photography 8" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-9.jpg" alt="Aira photography 9" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-10.JPG" alt="Aira photography 10" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-11.jpg" alt="Aira photography 11" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-12.jpg" alt="Aira photography 12" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-13.jpg" alt="Aira photography 13" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-14.jpg" alt="Aira photography 14" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-15.jpg" alt="Aira photography 15" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-16.jpg" alt="Aira photography 16" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-17.JPG" alt="Aira photography 17" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/aria-18.jpg" alt="Aira photography 18" loading="lazy" /></div>
 </div>
-        <div class="tab-grid photo-grid" data-panel="bounce" hidden>
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-1.jpg" alt="Bounce photography 1" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-2.jpg" alt="Bounce photography 2" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-3.jpg" alt="Bounce photography 3" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-4.jpg" alt="Bounce photography 4" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-5.jpg" alt="Bounce photography 5" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-6.jpg" alt="Bounce photography 6" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-7.jpg" alt="Bounce photography 7" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-8.jpg" alt="Bounce photography 8" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-10.jpg" alt="Bounce photography 10" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-11.jpg" alt="Bounce photography 11" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-12.jpg" alt="Bounce photography 12" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-13.jpg" alt="Bounce photography 13" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-16.jpg" alt="Bounce photography 16" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-17.jpg" alt="Bounce photography 17" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-18.jpg" alt="Bounce photography 18" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-19.jpg" alt="Bounce photography 19" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-20.JPG" alt="Bounce photography 20" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/bounce-21.jpg" alt="Bounce photography 21" loading="lazy" />
-          </div>
-
+<div class="tab-grid photo-grid" data-panel="bounce" hidden>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-1.jpg" alt="Bounce photography 1" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-2.jpg" alt="Bounce photography 2" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-3.jpg" alt="Bounce photography 3" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-4.jpg" alt="Bounce photography 4" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-5.jpg" alt="Bounce photography 5" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-6.jpg" alt="Bounce photography 6" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-7.jpg" alt="Bounce photography 7" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-8.jpg" alt="Bounce photography 8" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-10.jpg" alt="Bounce photography 10" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-11.jpg" alt="Bounce photography 11" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-12.jpg" alt="Bounce photography 12" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-13.jpg" alt="Bounce photography 13" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-16.jpg" alt="Bounce photography 16" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-17.jpg" alt="Bounce photography 17" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-18.jpg" alt="Bounce photography 18" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-19.jpg" alt="Bounce photography 19" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-20.JPG" alt="Bounce photography 20" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/bounce-21.jpg" alt="Bounce photography 21" loading="lazy" /></div>
 </div>
-        <div class="tab-grid photo-grid" data-panel="lords-of-the-manor" hidden>
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-1.jpg" alt="Lords of the Manor photography 1" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-2.jpg" alt="Lords of the Manor photography 2" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-3.jpg" alt="Lords of the Manor photography 3" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-4.jpg" alt="Lords of the Manor photography 4" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-5.JPG" alt="Lords of the Manor photography 5" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/lords-of-the-manor-6.JPG" alt="Lords of the Manor photography 6" loading="lazy" />
-          </div>
-
+<div class="tab-grid photo-grid" data-panel="lords-of-the-manor" hidden>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-1.jpg" alt="Lords of the Manor photography 1" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-2.jpg" alt="Lords of the Manor photography 2" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-3.jpg" alt="Lords of the Manor photography 3" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-4.jpg" alt="Lords of the Manor photography 4" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-5.JPG" alt="Lords of the Manor photography 5" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/lords-of-the-manor-6.JPG" alt="Lords of the Manor photography 6" loading="lazy" /></div>
 </div>
-        <div class="tab-grid photo-grid" data-panel="pulu-villas" hidden>
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-1.jpg" alt="Pulu Villas photography 1" loading="lazy" />
-          </div>
+<div class="tab-grid photo-grid" data-panel="pulu-villas" hidden>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-1.jpg" alt="Pulu Villas photography 1" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-2.jpg" alt="Pulu Villas photography 2" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-3.jpg" alt="Pulu Villas photography 3" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-4.jpg" alt="Pulu Villas photography 4" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-5.jpg" alt="Pulu Villas photography 5" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-6.jpg" alt="Pulu Villas photography 6" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-7.jpg" alt="Pulu Villas photography 7" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-9.jpg" alt="Pulu Villas photography 9" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-10.jpg" alt="Pulu Villas photography 10" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-11.jpg" alt="Pulu Villas photography 11" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-12.jpg" alt="Pulu Villas photography 12" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-13.jpg" alt="Pulu Villas photography 13" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-14.jpg" alt="Pulu Villas photography 14" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-16.jpg" alt="Pulu Villas photography 16" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-17.jpg" alt="Pulu Villas photography 17" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-18.jpg" alt="Pulu Villas photography 18" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-19.jpg" alt="Pulu Villas photography 19" loading="lazy" /></div>
+<div class="photo-frame"><img src="assets/images/placeholders/photography/pulu-villas-20.jpg" alt="Pulu Villas photography 20" loading="lazy" /></div>
+</div>
+  </div>
+</section>
 
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-2.jpg" alt="Pulu Villas photography 2" loading="lazy" />
-          </div>
+<section id="rates" class="sec sec--white">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 class="title"><span class="script">rates &amp;</span> <span class="heavy">Packages</span></h2>
+      <p class="rates-intro">All three come with a <strong>10&ndash;20% discount.</strong> A hook is the opening of a video, so each different one gives you another video to test. Not sure which package? Send me your brand and goals and I&rsquo;ll suggest one.</p>
+    </div>
+    <div class="packs">
+      <article class="pack">
+        <div class="pack-head"><h3>Basic</h3></div>
+        <div class="pack-body">
+          <p class="pack-kind">the ad tester</p>
+          <p class="pack-sum"><span class="sum-box sum-total"><b>3</b> videos</span></p>
+          <p class="pack-for"><b>Great for</b> a new product, or your first Facebook and Instagram ads.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Use them in your ads for <b>60 days</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Vertical videos (9:16), ready to run</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>A low-risk way to start</span></li></ul>
+          <p class="pack-why taped"><b>What you get out of it</b> You see what your audience responds to, without a big spend.</p>
+        </div>
+      </article>
+      <article class="pack">
+        <div class="pack-head"><h3>Premium</h3><p class="popular">Most popular</p></div>
+        <div class="pack-body">
+          <p class="pack-kind">the hook tester</p>
+          <p class="pack-sum"><span class="sum-box"><b>3</b> videos</span> <span class="sum-op">+</span> <span class="sum-box"><b>6</b> extra hooks</span> <span class="sum-op">=</span> <span class="sum-box sum-total"><b>9</b> videos</span></p>
+          <p class="pack-for"><b>Great for</b> getting more from ads that are starting to tire.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Use them in your ads for <b>60 days</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>3 openings (hooks) for each video</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>One trusted story, told more than one way</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Meta can show each person the opening that suits them</span></li></ul>
+          <p class="pack-why taped"><b>What you get out of it</b> Helps you find which opening angle actually stops people from scrolling. Stronger hook rates often translate into cheaper reach.</p>
+        </div>
+      </article>
+      <article class="pack on-wine">
+        <div class="pack-head"><h3>Advanced</h3></div>
+        <div class="pack-body">
+          <p class="pack-kind">the scaling kit</p>
+          <p class="pack-sum"><span class="sum-box"><b>6</b> videos</span> <span class="sum-op">+</span> <span class="sum-box"><b>9</b> extra hooks</span> <span class="sum-op">=</span> <span class="sum-box sum-total"><b>15</b> videos</span></p>
+          <p class="pack-for"><b>Great for</b> brands ready to put more money behind their ads.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Use them in your ads for <b>90 days</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Made in 2 rounds, so round 2 builds on what worked</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>Analysis of round 1</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>All the raw footage from b-roll, yours to keep, edit and repurpose forever</span></li></ul>
+          <p class="pack-why taped"><b>What you get out of it</b> You scale on evidence, not guesswork. Round 2 is built around what your audience actually responded to, so more of your budget goes into ideas that are already working.</p>
+        </div>
+      </article>
+    </div>
+    <div class="rounds on-wine">
+      <h3>How the Advanced rounds work</h3>
+      <ol class="steps"><li><span>Round 1: I make the first videos.</span></li><li><span>You run them and share the results.</span></li><li><span>Round 2: I make the rest around what worked.</span></li></ol>
+    </div>
+    <div class="promise"><p>I work with a small number of brands each month to keep quality high.</p></div>
+  </div>
+</section>
 
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-3.jpg" alt="Pulu Villas photography 3" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-4.jpg" alt="Pulu Villas photography 4" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-5.jpg" alt="Pulu Villas photography 5" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-6.jpg" alt="Pulu Villas photography 6" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-7.jpg" alt="Pulu Villas photography 7" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-9.jpg" alt="Pulu Villas photography 9" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-10.jpg" alt="Pulu Villas photography 10" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-11.jpg" alt="Pulu Villas photography 11" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-12.jpg" alt="Pulu Villas photography 12" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-13.jpg" alt="Pulu Villas photography 13" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-14.jpg" alt="Pulu Villas photography 14" loading="lazy" />
-          </div>
-
-<div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-16.jpg" alt="Pulu Villas photography 16" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-17.jpg" alt="Pulu Villas photography 17" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-18.jpg" alt="Pulu Villas photography 18" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-19.jpg" alt="Pulu Villas photography 19" loading="lazy" />
-          </div>
-
-          <div class="photo-frame">
-            <img src="assets/images/placeholders/photography/pulu-villas-20.jpg" alt="Pulu Villas photography 20" loading="lazy" />
-          </div>
+<section id="social" class="sec sec--blue">
+  <div class="wrap">
+    <h2 class="title"><span class="script">social</span> <span class="heavy">Media</span></h2>
+    <div class="profiles">
+      <div class="profile">
+        <div class="phone">
+          <span class="notch"></span>
+          <div class="screen"><img src="assets/images/hero.jpg" alt="Cerys smiling on a flower-lined street" loading="lazy"><p class="handle">@bycerys</p></div>
+        </div>
+        <div class="profile-info">
+          <h3>ByCerys</h3>
+          <p>UGC creator and data analyst sharing beginner-friendly AI tips.</p>
+          <svg class="arrow" viewBox="0 0 96 44" aria-hidden="true"><path d="M92 6C60 2 24 12 14 36M6 25l7 13 12-7"/></svg>
+          <ul class="channels"><li><a href="https://www.instagram.com/bycerys/" target="_blank" rel="noopener"><strong>Instagram</strong> @bycerys</a></li><li><a href="https://www.tiktok.com/@lifebycerys" target="_blank" rel="noopener"><strong>TikTok</strong> @lifebycerys</a></li><li><a href="https://www.youtube.com/channel/UCskJX8LGnjTSgEIZOMzyb2A" target="_blank" rel="noopener"><strong>YouTube</strong> @cerysdavies</a></li></ul>
+          <a class="pill pill--wine collab" href="mailto:hello@cgshowcase.co.uk?subject=Collaboration%20enquiry">Collab with bycerys</a>
         </div>
       </div>
-
-      <a href="#rates" class="section-arrow" aria-label="Scroll to rates"></a>
-    </section>
-
-    <section id="rates" class="content-section alt">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-label">Work with me</p>
-          <h2>Rates &amp; packages</h2>
+      <div class="profile">
+        <div class="phone">
+          <span class="notch"></span>
+          <div class="screen"><img src="assets/images/placeholders/photography/aria-12.jpg" alt="Cez and Gaz in hotel robes taking a mirror photo" loading="lazy"><p class="handle">@cezandgaz</p></div>
         </div>
-        <p class="category-intro category-intro--wide">
-          Packages below are offered at a <strong>10&ndash;20% discount.</strong><br>
-          Know exactly what you need? Tell us in your message and we&rsquo;ll put together a plan.<br>
-          Not sure yet? Send your brand and goals and we&rsquo;ll recommend the right formats.
-        </p>
-
-        <div class="rates-grid">
-          <div class="rate-card">
-            <div class="rate-card-header">
-              <h3>The Meta Ad Tester</h3>
-              <p class="rate-tagline">Low-Risk Entry</p>
-            </div>
-            <p class="rate-copy"><strong>Ideal for:</strong> Brands launching a new product, or new to Meta ads.</p>
-            <p class="rate-copy"><strong>The strategy:</strong> Gives Meta&rsquo;s algorithm exactly what it needs to find an audience without wasting ad spend, pairing a staple video with a flexible 30-day testing window.</p>
-            <ul>
-              <li>3x completed videos (9:16 vertical ratio)</li>
-              <li>30-day Meta Ads Usage License</li>
-            </ul>
-            <p class="rate-copy rate-benefit"><strong>Your benefit:</strong> Gather baseline performance data and pixel signals over a 4-week window, at a minimal entry cost.</p>
-          </div>
-          <div class="rate-card featured">
-            <p class="rate-badge">Most popular</p>
-            <div class="rate-card-header">
-              <h3>The Hook-Testing Matrix</h3>
-              <p class="rate-tagline">Performance Choice</p>
-            </div>
-            <p class="rate-copy"><strong>Ideal for:</strong> Meta performance marketers looking to fight creative fatigue and optimise Cost Per Acquisition (CPA).</p>
-            <p class="rate-copy"><strong>The strategy:</strong> Built for Meta&rsquo;s dynamic creative testing (DCT). Multiple hooks paired with a single high-trust narrative let Meta automatically serve the best combination to the right user.</p>
-            <ul>
-              <li>3x completed videos (9:16 vertical ratio)</li>
-              <li>6x hooks (2 per video, to scale winning hooks)</li>
-              <li>60-day Meta Ads Usage License</li>
-            </ul>
-            <p class="rate-copy rate-benefit"><strong>Your benefit:</strong> Drastically lowers cost-per-click (CPC) by giving the algorithm three chances to stop the scroll, preventing early creative fatigue.</p>
-          </div>
-          <div class="rate-card">
-            <div class="rate-card-header">
-              <h3>The Scaling Vault &amp; Raw Asset Kit</h3>
-              <p class="rate-tagline">Full-Scale Campaign</p>
-            </div>
-            <p class="rate-copy"><strong>Ideal for:</strong> High-consideration brands looking to scale their Meta ad accounts and build a robust creative pipeline.</p>
-            <p class="rate-copy"><strong>The strategy:</strong> A comprehensive campaign pack built for scaling winners. Five distinct narrative angles, multiple hooks, a 90-day license, and the raw files give your in-house media buyers endless iterations to play with.</p>
-            <ul>
-              <li>5x video assets</li>
-              <li>15x hook versions (3 per video, to scale winning hooks)</li>
-              <li>Full access to all raw video files, clean and unedited, with perpetual ownership for your in-house editors to remix</li>
-              <li>90-day Meta Ads Usage License</li>
-            </ul>
-            <p class="rate-copy rate-benefit"><strong>Your benefit:</strong> A massive asset library to constantly refresh the ad account, combat ad fatigue, and sustain efficient conversion rates over a full fiscal quarter.</p>
-          </div>
-        </div>
-
-        <p class="rates-statement rates-statement--accent">I work with a small number of brands each month to keep quality high.</p>
-        <p class="rates-statement-small">If you&rsquo;re looking for content that actually converts, I&rsquo;d love to hear from you.</p>
-      </div>
-
-      <a href="#contact" class="section-arrow" aria-label="Scroll to contact"></a>
-    </section>
-
-    <section id="contact" class="content-section contact-simple">
-      <div class="container contact-container">
-        <h2 class="contact-title">Let's create together</h2>
-
-        <div class="contact-list">
-          <a class="contact-row" href="mailto:hello@cgshowcase.co.uk" aria-label="Email me">
-            <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-icon">
-              <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5Zm2.2.4V6l6.8 5.2L18.8 6v-.1ZM18.8 8.8l-6.1 4.6a1.2 1.2 0 0 1-1.4 0L5.2 8.8v9a.3.3 0 0 0 .3.3h13a.3.3 0 0 0 .3-.3Z" />
-            </svg>
-            <span class="contact-pill">hello@cgshowcase.co.uk</span>
-          </a>
-
-          <a class="contact-row" href="https://www.instagram.com/cezandgaz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-icon">
-              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7Zm5 2.3A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 2.2A3.3 3.3 0 1 0 15.3 12 3.3 3.3 0 0 0 12 8.7Z" />
-            </svg>
-            <span class="contact-pill">@cezandgaz</span>
-          </a>
-
-          <a class="contact-row" href="https://www.tiktok.com/@cezandgaz" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" aria-hidden="true" class="contact-icon">
-              <path d="M14.6 2v11.2a3.4 3.4 0 1 1-2.4-3.2V7.5a5.8 5.8 0 1 0 4.6 5.7V8.4a7.3 7.3 0 0 0 4.2 1.3V7.2a4.8 4.8 0 0 1-3.4-1.4A4.7 4.7 0 0 1 16.1 2Z" />
-            </svg>
-            <span class="contact-pill">@cezandgaz</span>
-          </a>
+        <div class="profile-info">
+          <h3>Cez and Gaz</h3>
+          <p>A British couple showing great-value travel, what it really costs and how to film your own.</p>
+          <svg class="arrow" viewBox="0 0 96 44" aria-hidden="true"><path d="M92 6C60 2 24 12 14 36M6 25l7 13 12-7"/></svg>
+          <ul class="channels"><li><a href="https://www.instagram.com/cezandgaz/" target="_blank" rel="noopener"><strong>Instagram</strong> @cezandgaz</a></li><li><a href="https://www.tiktok.com/@cezandgaz" target="_blank" rel="noopener"><strong>TikTok</strong> @cezandgaz</a></li><li><a href="https://www.youtube.com/@CezandGaz" target="_blank" rel="noopener"><strong>YouTube</strong> @CezandGaz</a></li><li><a href="https://www.youtube.com/@CezandGazTravel" target="_blank" rel="noopener"><strong>YouTube</strong> @CezandGazTravel</a></li></ul>
+          <a class="pill pill--wine collab" href="mailto:cezandgaz@cgshowcase.co.uk?subject=Collaboration%20enquiry">Collab with cezandgaz</a>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer-links">
-          <a href="#top">Top</a>
-          <a href="#product-ugc">Product UGC</a>
-          <a href="#hospitality">Travel + Tourism</a>
-          <a href="#photography">Photography</a>
-          <a href="#rates">Rates</a>
-          <a href="#contact">Contact</a>
-          <a href="faq.html">FAQ</a>
-        </div>
-        <div class="footer-copyright">© <span id="year"></span> CG Showcase</div>
-      </div>
-    </footer>
+<section id="contact" class="sec sec--wine on-wine">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="title"><span class="script">say</span> <span class="heavy">Hello</span></h2>
+      <a class="email" href="mailto:hello@cgshowcase.co.uk">hello@cgshowcase.co.uk</a>
+    </div>
+    <div class="print"><img src="assets/images/placeholders/photography/bounce-21.jpg" alt="Smiling by the road with a city skyline behind" loading="lazy"></div>
+  </div>
+</section>
+</main>
 
-    <div class="lightbox" id="lightbox" hidden>
+<footer class="foot on-wine">
+  <div class="wrap">
+    <nav aria-label="Footer"><a href="#top">Top</a><a href="#about">About</a><a href="#brands">Brands</a><a href="#product-ugc">Videos</a><a href="#photography">Photography</a><a href="#rates">Rates</a><a href="#social">Social</a><a href="#contact">Contact</a><a href="faq.html">FAQ</a></nav>
+    <p>© <span id="year"></span> CG Showcase</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
       <button class="lightbox-close" type="button" aria-label="Close gallery" data-lightbox-close>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
       </button>
@@ -1391,7 +1043,7 @@
       <div class="lightbox-counter" id="lightboxCounter"></div>
     </div>
 
-    <script>
+<script>
       document.addEventListener("DOMContentLoaded", () => {
         const year = document.getElementById("year");
         if (year) year.textContent = String(new Date().getFullYear());
@@ -1586,5 +1238,240 @@
 
       });
     </script>
-  </body>
+<script>
+// The videos on the opening page: one looping grid video painted as cards along a curved strip of film.
+(() => {
+  const TILES = 10, PITCH = 196;          // clips in the grid; card spacing
+  const PUSH = 0.083;                     // how much the strip curves towards you
+  const AUTO = 50;                        // drift, units per second
+  const RATIO = 0.7111;                   // one tile: 384 × 540
+  const SPROCKET = 34, MARGIN = 26;       // film holes and the film showing above and below a card
+  const FILM = '#1d030a';
+
+  const band = document.getElementById('band');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let u = 1, mid = 720, midY = 180, width = 1440, tall = 360, dpr = 1, half = 706, reach = 980;
+
+  const canvas = document.createElement('canvas');
+  const ctx = canvas.getContext('2d');
+  const poster = new Image();
+  const video = reduced.matches ? null : document.createElement('video');
+  let fade = 0;
+
+  // cards are painted from a copy of the last good frame, so the loop point never flashes
+  const held = document.createElement('canvas');
+  const hctx = held.getContext('2d');
+  let holding = false;
+  function grab() {
+    if (!video || video.seeking || video.readyState < 2 || !video.videoWidth) return;
+    if (held.width !== video.videoWidth) { held.width = video.videoWidth; held.height = video.videoHeight; }
+    hctx.drawImage(video, 0, 0);
+    holding = true;
+  }
+
+  band.appendChild(canvas);
+  let onScreen = true;
+  const playVideo = () => { if (video && onScreen) video.play().catch(() => {}); };
+  poster.src = 'media/reels-grid.webp';
+  if (video) {
+    video.muted = true;
+    video.loop = true;
+    video.preload = 'auto';
+    video.setAttribute('muted', '');
+    video.setAttribute('playsinline', '');
+    video.setAttribute('aria-hidden', 'true');
+    band.appendChild(video);
+    video.addEventListener('canplay', playVideo);
+    video.src = 'media/reels-grid.mp4';
+    playVideo();
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) playVideo(); });
+
+  const push = t => t * (1 + PUSH * (t / half) ** 2);
+  function unpush(x) {                    // inverse of push(), so a drag follows the pointer 1:1
+    let t = x;
+    for (let k = 0; k < 6; k++) {
+      const a = PUSH / (half * half);
+      t -= (t + a * t * t * t - x) / (1 + 3 * a * t * t);
+    }
+    return t;
+  }
+  const edgeHeight = x => 280 + 92 * (Math.abs(x) / half) ** 2.6;
+
+  function roundedQuad(pts, r) {
+    const path = new Path2D();
+    pts.forEach((p, k) => {
+      const prev = pts[(k + 3) % 4], next = pts[(k + 1) % 4];
+      const toward = q => {
+        const dx = q[0] - p[0], dy = q[1] - p[1], len = Math.hypot(dx, dy) || 1;
+        return [p[0] + dx / len * r, p[1] + dy / len * r];
+      };
+      const a = toward(prev), b = toward(next);
+      if (k) path.lineTo(a[0], a[1]); else path.moveTo(a[0], a[1]);
+      path.quadraticCurveTo(p[0], p[1], b[0], b[1]);
+    });
+    path.closePath();
+    return path;
+  }
+
+  function paintTile(source, sw, sh, tile, box) {
+    if (!sw) return;
+    const cw = sw / 5, ch = sh / 2;
+    ctx.drawImage(source, (tile % 5) * cw + 1, Math.floor(tile / 5) * ch + 1, cw - 2, ch - 2, ...box);
+  }
+
+  let scroll = 0;
+  const wrap = (n, m) => ((n % m) + m) % m;
+
+  // the film's middle line and half height at a point across the screen
+  function at(px) {
+    const x = (px - mid) / u, d = Math.abs(x) / half;
+    return { cy: midY - 12 * d * d * u, h: (edgeHeight(x) / 2 + MARGIN) * u };
+  }
+  function strip() {
+    ctx.beginPath();
+    for (let px = -20; px <= width + 20; px += 20) { const s = at(px); ctx.lineTo(px, s.cy - s.h); }
+    for (let px = width + 20; px >= -20; px -= 20) { const s = at(px); ctx.lineTo(px, s.cy + s.h); }
+    ctx.closePath();
+    ctx.fillStyle = FILM;
+    ctx.fill();
+    ctx.globalCompositeOperation = 'destination-out';
+    for (let k = Math.ceil((scroll - reach) / SPROCKET); k * SPROCKET - scroll <= reach; k++) {
+      const px = mid + push(k * SPROCKET - scroll) * u;
+      if (px < -20 || px > width + 20) continue;
+      const s = at(px), w = 13 * u, h = 10 * u;
+      ctx.fillRect(px - w / 2, s.cy - s.h + 7 * u, w, h);
+      ctx.fillRect(px - w / 2, s.cy + s.h - 7 * u - h, w, h);
+    }
+    ctx.globalCompositeOperation = 'source-over';
+  }
+
+  function draw() {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, width, tall);
+    grab();
+    strip();
+    for (let k = Math.ceil((scroll - reach) / PITCH); k * PITCH - scroll <= reach; k++) {
+      const x = push(k * PITCH - scroll);
+      const d = Math.abs(x) / half;
+      const w = 170 + 48 * d * d;
+      if (Math.abs(x) - w / 2 > width / u / 2 + 4) continue;
+
+      const hl = edgeHeight(x - w / 2) * u, hr = edgeHeight(x + w / 2) * u;
+      const W = w * u, H = Math.max(hl, hr);
+      const left = mid + x * u - W / 2, cy = midY - 12 * d * d * u;
+      const tile = wrap(k, TILES);
+      const tileH = Math.max(H, W / RATIO), tileW = tileH * RATIO;
+      const box = [left + (W - tileW) / 2, cy - tileH / 2, tileW, tileH];
+
+      ctx.save();
+      ctx.clip(roundedQuad([[left, cy - hl / 2], [left + W, cy - hr / 2], [left + W, cy + hr / 2], [left, cy + hl / 2]], 8 * u));
+      ctx.fillStyle = '#A1C0E5';
+      ctx.fillRect(left, cy - H / 2, W, H);
+      if (fade < 1) paintTile(poster, poster.naturalWidth, poster.naturalHeight, tile, box);
+      if (holding) {
+        ctx.globalAlpha = fade;
+        paintTile(held, held.width, held.height, tile, box);
+        ctx.globalAlpha = 1;
+      }
+      ctx.restore();
+    }
+  }
+
+  function measure() {
+    width = band.clientWidth;
+    tall = band.clientHeight;
+    u = tall / 436;                       // tallest card, the film round it and the lift at the edges
+    if (width < 820) u = Math.min(u, width / 520);
+    mid = width / 2;
+    midY = tall / 2 + 6 * u;
+    half = Math.max(706, width / u / 2 - 14);
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(tall * dpr);
+    canvas.style.width = width + 'px';
+    canvas.style.height = tall + 'px';
+    reach = unpush(width / u / 2 + 170);
+    draw();
+  }
+
+  /* drag, momentum, drift */
+  let speed = reduced.matches ? 0 : AUTO;
+  let dragging = false, lastT = 0, samples = [];
+  const pointerT = e => unpush((e.clientX - band.getBoundingClientRect().left - mid) / u);
+
+  band.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    dragging = true;
+    playVideo();
+    band.classList.add('dragging');
+    band.setPointerCapture(e.pointerId);
+    lastT = pointerT(e);
+    samples = [{ time: e.timeStamp, scroll }];
+  });
+  band.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const t = pointerT(e);
+    scroll -= t - lastT;
+    lastT = t;
+    samples.push({ time: e.timeStamp, scroll });
+    while (samples.length > 2 && e.timeStamp - samples[0].time > 90) samples.shift();
+    draw();
+  });
+  const release = e => {
+    if (!dragging) return;
+    dragging = false;
+    band.classList.remove('dragging');
+    const first = samples[0], last = samples[samples.length - 1];
+    const still = !first || e.timeStamp - last.time > 80 || last.time === first.time;
+    speed = still ? 0 : (last.scroll - first.scroll) / (last.time - first.time) * 1000;
+    speed = Math.max(-3000, Math.min(3000, speed));
+  };
+  band.addEventListener('pointerup', release);
+  band.addEventListener('pointercancel', release);
+  band.addEventListener('dragstart', e => e.preventDefault());
+
+  const clock = document.documentElement.animate([{}, {}], { duration: 1e9 });
+  let before = null;
+  function tick() {
+    const now = clock.currentTime || 0;
+    const dt = before === null ? 0 : Math.min((now - before) / 1000, 0.5);
+    before = now;
+    if (!onScreen) { requestAnimationFrame(tick); return; }
+    if (!dragging) {
+      const rest = reduced.matches ? 0 : AUTO;
+      speed = rest + (speed - rest) * Math.pow(0.05, dt);
+      scroll += speed * dt;
+    }
+    if (holding) fade = Math.min(1, fade + dt / 0.4);
+    draw();
+    requestAnimationFrame(tick);
+  }
+
+  // one entrance, on the opening page only
+  function entrance() {
+    if (reduced.matches) return;
+    const run = (key, frames, delay, duration = 800) =>
+      document.querySelectorAll(`[data-enter="${key}"]`).forEach(el =>
+        el.animate(frames, { delay, duration, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' }));
+    const rise = [{ opacity: 0, translate: '0 40px' }, { opacity: 1, translate: '0 0' }];
+    run('name', rise, 80, 900);
+    run('script', [{ opacity: 0, clipPath: 'inset(0 100% 0 0)' }, { opacity: 1, clipPath: 'inset(0 0 0 0)' }], 450, 700);
+    run('portrait', [{ opacity: 0, translate: '0 90px' }, { opacity: 1, translate: '0 0' }], 200, 1100);
+    run('role', [{ opacity: 0, scale: .6 }, { opacity: 1, scale: 1 }], 700, 500);
+    run('more', rise, 600);
+    run('cards', [{ opacity: 0, translate: '80px 0' }, { opacity: 1, translate: '0 0' }], 300, 1100);
+  }
+
+  addEventListener('resize', measure);
+  new IntersectionObserver(([entry]) => {
+    onScreen = entry.isIntersecting;
+    if (onScreen) playVideo(); else if (video) video.pause();
+  }).observe(band);
+  measure();
+  entrance();
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
 </html>
