@@ -419,7 +419,7 @@ h1 .name { display: block; font-weight: 900; font-size: clamp(6rem, min(18vw, 22
 .videos-page .why-it-works-panel .try { display: block; margin-top: 9px; }
 .videos-page .why-it-works-panel .try b { color: var(--paper); }
 .videos-page .subhead { padding-bottom: clamp(28px, 4vw, 48px); }
-.videos-page #hospitality { padding-top: 0; }
+.follow-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .videos-page .subhead .star--d { top: 50%; bottom: auto; }
 .follow-words { margin: 22px 0 20px; font-size: 1.12rem; }
 /* no room for the note beside the button on the narrowest two-column screens */
